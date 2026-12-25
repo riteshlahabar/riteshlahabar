@@ -54,7 +54,7 @@ The practical result: **complete Flutter + Laravel eCommerce platforms delivered
 
 **Etsy Data** ([Laravel](https://github.com/riteshlahabar/etsy_data), [Python](https://github.com/riteshlahabar/python_etsy_data_scraping)) — Laravel business intelligence and lead generation platform backed by a Python FastAPI microservice.
 
-**DevOps pipeline** ([Docker and Jenkins](https://github.com/riteshlahabar/demopractice_devops)) — Laravel project built through a Dockerfile and Jenkins pipeline with SonarQube code-quality checks.
+**DevOps pipeline** ([Docker and Jenkins](https://github.com/riteshlahabar/demopractice_devops)) — DevOps practice project: a Laravel app with a Dockerfile (Nginx, PHP-FPM, Supervisor) and a multi-stage Jenkins pipeline.
 
 ## Contact
 
