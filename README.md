@@ -38,6 +38,12 @@ The practical result: **complete Flutter + Laravel eCommerce platforms delivered
 
 **Zoone One** ([Laravel](https://github.com/riteshlahabar/zoone_one_corzin)) — multivendor eCommerce marketplace in Laravel 13 and Livewire, with vendor, catalogue and order management, PDF invoicing and Excel import/export.
 
+**HolidayKart B2B** ([Laravel](https://github.com/riteshlahabar/holidaykart_b2b)) — travel booking portal where agents book tour packages, activities and transfers for their own customers at agreed discounts. Laravel 13 modular monolith with Razorpay checkout and PDF tickets carrying the agent's own branding.
+
+**IntentScore** ([Laravel](https://github.com/riteshlahabar/proposalintentscoreinternal)) — client proposal portal. Each client gets one private link; opens, section views and scroll depth are tracked to score buying intent, with web-push alerts when a proposal is viewed, meeting booking and role-based access.
+
+**GroomerLoop** ([Laravel](https://github.com/riteshlahabar/os_groomerloop)) — pet-grooming SaaS in Laravel 13 with online booking, scheduling, CRM and Stripe subscriptions, split into feature modules.
+
 **Tanker** ([Laravel](https://github.com/riteshlahabar/tanker_laravel), [driver app](https://github.com/riteshlahabar/tanker_app)) — water tanker delivery and dispatch platform. Laravel 13 backend with Sanctum and DataTables reporting, and a Flutter driver app with background GPS, audio and vibration alerts.
 
 **Bawaskar ERP** ([Laravel](https://github.com/riteshlahabar/bawaskar_tech), [salesman app](https://github.com/riteshlahabar/bawasakar_salesman_app), [dealer app](https://github.com/riteshlahabar/bawasakar_dealer_app), [customer app](https://github.com/riteshlahabar/bawaskar_customer_app)) — Laravel ERP and eCommerce platform covering B2B and B2C sales, HRMS, inventory, GPS attendance and JWT-secured REST APIs, with three companion Flutter apps for salesmen, dealers and customers.
