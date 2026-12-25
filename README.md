@@ -40,7 +40,7 @@ The practical result: **complete Flutter + Laravel eCommerce platforms delivered
 
 **HolidayKart B2B** ([Laravel](https://github.com/riteshlahabar/holidaykart_b2b)) — travel booking portal where agents book tour packages, activities and transfers for their own customers at agreed discounts. Laravel 13 modular monolith with Razorpay checkout and PDF tickets carrying the agent's own branding.
 
-**IntentScore** ([Laravel](https://github.com/riteshlahabar/proposalintentscoreinternal)) — client proposal portal. Each client gets one private link; opens, section views and scroll depth are tracked to score buying intent, with web-push alerts when a proposal is viewed, meeting booking and role-based access.
+**IntentScore** ([Laravel](https://github.com/riteshlahabar/proposalintentscoreinternal)) — client proposal portal. Each client gets one private link; opens, section views and clicks are tracked to score buying intent, with web-push alerts when a proposal is viewed, meeting booking and role-based access.
 
 **GroomerLoop** ([Laravel](https://github.com/riteshlahabar/os_groomerloop)) — pet-grooming SaaS in Laravel 13 with online booking, scheduling, CRM and Stripe subscriptions, split into feature modules.
 
